@@ -2,9 +2,9 @@
 
 This repository holds [Agent Skills](https://agentskills.io) for three public sites. It is also a Claude Code plugin marketplace. The sites:
 
-- **[The GTM Directory](https://thegtmdirectory.com)**: go-to-market software, with dated vendor-verified facts;
-- **[JMC Go-to-Market Systems](https://jaymountconsulting.com)**: public frameworks and free tools for building a B2B go-to-market system;
-- **[jaymount.com](https://jaymount.com)**: Jay Mount's frameworks, essays and talks.
+- **[The GTM Directory](https://thegtmdirectory.com/?utm_source=github&utm_medium=referral&utm_campaign=agent-skills&utm_content=readme)**: go-to-market software, with dated vendor-verified facts;
+- **[JMC Go-to-Market Systems](https://jaymountconsulting.com/?utm_source=github&utm_medium=referral&utm_campaign=agent-skills&utm_content=readme)**: public frameworks and free tools for building a B2B go-to-market system;
+- **[jaymount.com](https://jaymount.com/?utm_source=github&utm_medium=referral&utm_campaign=agent-skills&utm_content=readme)**: Jay Mount's frameworks, essays and talks.
 
 Each skill tells an agent when to use the source, how to query it, and how to cite it with an as-of date. No figure in these skills is typed in by hand. Counts, prices and dates are fetched from the source when the agent answers.
 
